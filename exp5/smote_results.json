@@ -1,0 +1,26 @@
+{
+    "Original": {
+        "Accuracy": 0.8226332970620239,
+        "F1_Score": 0.8126211200287627,
+        "Time_Seconds": 0.27370500564575195,
+        "Resampled_Size": 2144
+    },
+    "SMOTE": {
+        "Accuracy": 0.8890097932535365,
+        "F1_Score": 0.8868749027473714,
+        "Time_Seconds": 3.939286947250366,
+        "Resampled_Size": 3550
+    },
+    "BorderlineSMOTE": {
+        "Accuracy": 0.8258977149075082,
+        "F1_Score": 0.8178604834291575,
+        "Time_Seconds": 0.5649745464324951,
+        "Resampled_Size": 2561
+    },
+    "SVMSMOTE": {
+        "Accuracy": 0.8563656147986942,
+        "F1_Score": 0.8523612141660212,
+        "Time_Seconds": 2.6253392696380615,
+        "Resampled_Size": 3021
+    }
+}
